@@ -4,7 +4,11 @@
 <body>
     <h2>🔬 Researcher | Public Health | </h1>
     <p>
-        an aspiring researcher dedicated to making a significant impact in the realm of health.  I hold a degree in Public Health and Health Education & Promotion. My journey has been enriched by over 7 years of practical experience as a health educator in elementary schools. My passion lies in a spectrum of areas including innovative methods to promote physical activity, theory-based interventions, psycology of exercise, school health, public health, health education & promotion, as well as nutrition, community health and mental health. With eager anticipation, I look forward to embarking on my graduate journey, delving deeper into these vital fields.
+        Hello, I am Samira Sadeghi, a Public Health graduate with a background in Health Education and Promotion and over seven years of professional experience as a health educator.
+
+My academic and research interests include Health Promotion, Behavioral Science, Epidemiology, and Digital Health. I am particularly interested in theory-based interventions, behavior change models (especially the Theory of Planned Behavior), and the application of digital technologies and educational strategies to improve health outcomes.
+
+I am passionate about evidence-based research, disease prevention, and developing innovative approaches to promoting healthy lifestyles and improving population health.
     </p>
 
 
